@@ -372,3 +372,4 @@ bridges:
 3. **Phase gating** -- the compiler refuses to apply intents for features above the current phase, preventing premature rollout
 4. **Dry-run by default** -- `intent plan` shows exactly what would be configured before any hardware changes
 5. **OPI-aligned API** -- the vendor-neutral layer mirrors OPI gRPC protobuf schemas for future interop
+# intent_compiler
